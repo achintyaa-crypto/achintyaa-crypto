@@ -2,7 +2,7 @@
 
 Final-year B.Tech student in Production and Industrial Engineering at IIT Roorkee, building backend and full-stack systems. I care most about the parts that are easy to get subtly wrong: authentication, data models, request routing, and what happens under load.
 
-**[Resume](Achintya_Anand_Resume.pdf)** · achintya_a@me.iitr.ac.in
+**[Resume](Achintya_Anand_Resume.pdf)** · [LinkedIn](https://linkedin.com/in/achintya-anand-446b80340) · achintya_a@me.iitr.ac.in
 
 ---
 
